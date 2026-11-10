@@ -11,12 +11,19 @@ void selectionSort(int arr[], int n){
     int min_idx;
     for(int i=0; i<n-1; i++){
         min_idx = i;
+        
         for(int j=i+1; j<n; j++){
             if(arr[min_idx] > arr[j]){
                 min_idx = j;
             }
         }
         swap(&arr[min_idx], &arr[i]);
+        
+        for(int k=0; k<n; k++){
+            cout << arr[k] << " ";
+        }
+        
+        cout << endl;
     }
 }
 
@@ -29,9 +36,9 @@ int main(){
     cout << endl;
 
     selectionSort(arr, 6);
-    for(auto i : arr){
-        cout << i << " ";
-    }
+    // for(auto i : arr){
+    //     cout << i << " ";
+    // }
 
     return 0;
 }
