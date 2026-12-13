@@ -1,8 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-
-
 int counter(int count){
     if(count == 10){
         return count;
